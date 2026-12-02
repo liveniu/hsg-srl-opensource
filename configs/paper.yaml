@@ -1,0 +1,81 @@
+# These settings are loaded by preprocessing, train.py, and eval.py.
+hsg:
+  s0_m: 60.0
+  eta: 0.75
+  feature_scale_m: 10.0
+  aspect_ratio: [0.5, 3.0]
+pairs:
+  time_window_s: 0.35
+  bracket_gap_s: 0.70
+  separation_m: 2.0
+  min_kappa: 0.20
+  min_kappa_gap: 0.05
+  temporal_gap_s: 0.20
+  temporal_reuse: 512
+training:
+  epochs: 80
+  batch_size: 256
+  learning_rate: 0.001
+  seeds: [0, 1, 2]
+  threads: 2
+  residual_bound_m: 1.0
+  magnitude_weight: 0.10
+  mean_weight: 1.0
+  pair_mean_weight: 0.50
+  temporal_weight: 0.02
+  disagreement_floor: 0.05
+  magnitude_floor: 0.25
+association:
+  score_threshold: 0.70
+  max_time_gap_sec: 1.2
+  max_distance_m: 2.5
+  min_samples: 5
+  sample_count: 12
+  active_timeout_sec: 2.0
+  time_sigma: 0.6
+  distance_sigma: 0.75
+  shape_sigma: 0.35
+  time_weight: 0.25
+  distance_weight: 0.45
+  shape_weight: 0.30
+  sync_gap_sec: 0.05
+  max_history: 180
+  merge_every_batches: 5
+pseudo_identity:
+  max_history: 60
+  lumpi: {score_threshold: 0.70, max_distance_m: 2.5, distance_sigma: 1.5, shape_sigma: 0.50}
+  koper: {score_threshold: 0.70, max_distance_m: 2.5, distance_sigma: 1.5, shape_sigma: 0.50}
+  synth: {score_threshold: 0.75, max_distance_m: 2.0, distance_sigma: 1.0, shape_sigma: 0.35}
+split: [0.60, 0.10, 0.30]
+evaluation:
+  bootstrap_draws: 1000
+  bootstrap_seed: 20260921
+  bins_hz: 10
+  similarity_range_m: 2.5
+  distance_thresholds_m: [0.5, 1.0, 1.5, 2.0]
+  beta_grid: [0.0, 1.0, 0.05]
+  s0_grid_m: [30.0, 60.0, 120.0]
+  eta_grid: [0.50, 0.75, 1.0]
+detector:
+  batch: l0hn_yolo_001
+  gt_batch: l0hn_gt_001
+  model: yolo26l.pt
+  imgsz: [384, 640]
+  classes: [2, 5, 7]
+  conf: 0.25
+  iou: 0.70
+  clip_margin_px: 3
+  clip_margin_ratio: 0.01
+  min_valid_streak: 3
+matching:
+  min_overlap: 8
+  gate_m: 3.0
+  margin_m: 0.75
+  max_gap_s: 0.12
+  sanity_m: 10.0
+  dt_min: -1.5
+  dt_max: 1.5
+  dt_step: 0.05
+  dt_gate_m: 4.0
+  dt_sample_tracks: 60
+  min_affine_samples: 500

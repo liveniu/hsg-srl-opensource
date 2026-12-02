@@ -1,0 +1,33 @@
+{
+  "site": "lumpi_M6",
+  "cameras": [
+    "C05",
+    "C06",
+    "C07"
+  ],
+  "eligible_cameras": [
+    "C05",
+    "C06",
+    "C07"
+  ],
+  "split_bounds": {
+    "train": [
+      0.06666666667,
+      216.0
+    ],
+    "val": [
+      216.0333333,
+      252.0
+    ],
+    "test": [
+      252.0333333,
+      359.9666667
+    ]
+  },
+  "n_train_pairs": 104976,
+  "n_val_pairs": 14499,
+  "n_temporal": 327871,
+  "train_latest_sec": 215.96666666666667,
+  "val_latest_sec": 251.96666666666667,
+  "temporal_latest_sec": 216.0
+}

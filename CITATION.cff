@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: >-
+  Geometry-Guided Metric Localization With Self-Supervised Residual
+  Learning for Roadside Multi-Camera Vehicle Tracking
+message: If you use this artifact, please cite the accompanying manuscript.
+type: software
+license: MIT
+repository-code: https://github.com/liveniu/hsg-srl-opensource
+version: 0.0.1
+authors:
+  - family-names: Niu
+    given-names: Jin
+    affiliation: Zhejiang University
+  - family-names: Xie
+    given-names: Haibo
+    affiliation: Zhejiang University
+  - family-names: Bai
+    given-names: Jie
+    affiliation: Zhejiang University
+  - family-names: Liu
+    given-names: Zhengwen
+    affiliation: Beijing Institute of Petrochemical Technology
+abstract: >-
+  Reproducibility package for overlap-gated HSG-SRL on LUMPI, Ko-PER,
+  and Synthehicle. Licensed roadside videos are downloaded separately.
+  The geometry databases for the published tables are archived separately
+  from this git repository.
+references:
+  - type: dataset
+    title: HSG-SRL frozen geometry databases
+    doi: 10.5281/zenodo.24342141
+    year: 2026
+    authors:
+      - family-names: Niu
+        given-names: Jin
+        affiliation: Zhejiang University
+keywords:
+  - roadside perception
+  - multi-camera tracking
+  - vehicle localization

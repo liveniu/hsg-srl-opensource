@@ -1,0 +1,14 @@
+{
+  "site": "ko_per",
+  "cameras": [
+    "SK1",
+    "SK4"
+  ],
+  "edges": [
+    {
+      "a": "SK1",
+      "b": "SK4"
+    }
+  ],
+  "predicate": "area > 0"
+}

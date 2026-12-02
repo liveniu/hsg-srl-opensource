@@ -1,0 +1,14 @@
+{
+  "site": "lumpi_M4",
+  "cameras": [
+    "C06",
+    "C07"
+  ],
+  "edges": [
+    {
+      "a": "C06",
+      "b": "C07"
+    }
+  ],
+  "predicate": "area > 0"
+}

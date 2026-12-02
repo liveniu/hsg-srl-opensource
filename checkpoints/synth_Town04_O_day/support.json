@@ -1,0 +1,34 @@
+{
+  "site": "synth_Town04_O_day",
+  "cameras": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "eligible_cameras": [
+    "C01",
+    "C02",
+    "C04"
+  ],
+  "split_bounds": {
+    "train": [
+      0.2,
+      108.0
+    ],
+    "val": [
+      108.1,
+      126.0
+    ],
+    "test": [
+      126.1,
+      179.9
+    ]
+  },
+  "n_train_pairs": 2503,
+  "n_val_pairs": 250,
+  "n_temporal": 9756,
+  "train_latest_sec": 107.9,
+  "val_latest_sec": 125.9,
+  "temporal_latest_sec": 108.0
+}

@@ -1,0 +1,33 @@
+{
+  "site": "lumpi_M2",
+  "cameras": [
+    "C08",
+    "C09",
+    "C10"
+  ],
+  "eligible_cameras": [
+    "C08",
+    "C09",
+    "C10"
+  ],
+  "split_bounds": {
+    "train": [
+      0.04,
+      264.9128418
+    ],
+    "val": [
+      264.92,
+      309.0516552
+    ],
+    "test": [
+      309.06,
+      441.48
+    ]
+  },
+  "n_train_pairs": 59482,
+  "n_val_pairs": 12279,
+  "n_temporal": 450697,
+  "train_latest_sec": 264.8764305133536,
+  "val_latest_sec": 309.0158371981449,
+  "temporal_latest_sec": 264.91284183591875
+}

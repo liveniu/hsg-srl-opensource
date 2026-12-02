@@ -1,0 +1,31 @@
+{
+  "site": "ko_per",
+  "cameras": [
+    "SK1",
+    "SK4"
+  ],
+  "eligible_cameras": [
+    "SK1",
+    "SK4"
+  ],
+  "split_bounds": {
+    "train": [
+      0.080017,
+      232.160004
+    ],
+    "val": [
+      232.200012,
+      270.839996
+    ],
+    "test": [
+      270.880005,
+      386.920013
+    ]
+  },
+  "n_train_pairs": 7428,
+  "n_val_pairs": 1504,
+  "n_temporal": 76817,
+  "train_latest_sec": 232.120025,
+  "val_latest_sec": 270.80001799999997,
+  "temporal_latest_sec": 232.160004
+}
